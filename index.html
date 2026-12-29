@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Can We Go Live? Release readiness assessments</title>
+  <meta name="description" content="Know whether your release is ready. Rapid quality assessments and expert advice that show your biggest risks before you go live.">
+  <meta name="theme-color" content="#0a1020">
+  <link rel="canonical" href="https://canigolive.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://canigolive.com/">
+  <meta property="og:title" content="Can we go live?">
+  <meta property="og:description" content="Release readiness assessments: know your risks before you ship.">
+  <meta property="og:image" content="https://canigolive.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="logo" href="#main"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>Can We Go Live?</a>
+      <nav aria-label="Main">
+        <a href="#risks">Risks</a>
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a class="btn small" href="#contact">Talk to us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Release readiness assessments</p>
+          <h1>Release day is close.<br><span class="go-text">Can you go live?</span></h1>
+          <p class="lead">We show you where your product really stands, which risks matter most and what to fix first. Then you decide with confidence.</p>
+          <p class="actions">
+            <a class="btn" href="#check">Check your readiness</a>
+            <a class="btn ghost" href="#services">See our services</a>
+          </p>
+          <p class="note">8 questions, about 2 minutes. Your answers stay in your browser.</p>
+        </div>
+
+        <figure class="board">
+          <figcaption><span>Example readiness board</span><span class="chip caution">Caution</span></figcaption>
+          <ul>
+            <li><span class="dot go"></span>Functional requirements<b class="go">Go</b></li>
+            <li><span class="dot go"></span>User value<b class="go">Go</b></li>
+            <li><span class="dot caution"></span>Performance under load<b class="caution">Caution</b></li>
+            <li><span class="dot go"></span>Data security<b class="go">Go</b></li>
+            <li><span class="dot nogo"></span>Recovery from failure<b class="nogo">No-Go</b></li>
+            <li><span class="dot caution"></span>Monitoring and alerting<b class="caution">Caution</b></li>
+          </ul>
+          <p>Next step: make sure you can roll forward with a fix in minutes.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap">
+        <blockquote>
+          <p>“Quality is value to some person, who matters.”</p>
+          <footer>Jerry Weinberg</footer>
+        </blockquote>
+        <p>Testing is never “done”. But you can know enough to take the decision.</p>
+      </div>
+    </section>
+
+    <section id="check">
+      <div class="wrap narrow">
+        <p class="eyebrow">Self-check</p>
+        <h2>How ready is your release?</h2>
+        <p class="lead">Answer honestly. This is a first indication, not a full assessment.</p>
+        <noscript><p class="panel">The self-check needs JavaScript. You can still <a href="mailto:info@canigolive.com">email us</a>.</p></noscript>
+
+        <form id="readiness" class="panel" hidden>
+          <ol id="questions"></ol>
+          <button class="btn" type="submit">Show my result</button>
+          <p id="missing" class="missing" role="alert"></p>
+        </form>
+
+        <div id="result" class="panel result" tabindex="-1" hidden>
+          <p class="chip" id="verdict"></p>
+          <h3 id="headline"></h3>
+          <p id="summary"></p>
+          <div id="gaps-block">
+            <h4>Look at these first</h4>
+            <ul id="gaps"></ul>
+          </div>
+          <p class="actions">
+            <a class="btn" id="send" href="mailto:info@canigolive.com">Email us my result</a>
+            <button class="btn ghost" type="button" id="again">Start again</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="risks" class="alt">
+      <div class="wrap">
+        <p class="eyebrow">What we look at</p>
+        <h2>Sixteen questions before you ship</h2>
+        <div class="grid four">
+          <article class="card">
+            <h3>Value</h3>
+            <ul>
+              <li>Do we meet our functional requirements?</li>
+              <li>Do we deliver the intended value?</li>
+              <li>Will we make our users happy?</li>
+              <li>Do we meet accessibility standards?</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Trust and scale</h3>
+            <ul>
+              <li>Is our data secure?</li>
+              <li>Do we meet performance expectations?</li>
+              <li>Can we scale when demanded?</li>
+              <li>Do we meet portability expectations?</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Resilience</h3>
+            <ul>
+              <li>Are we resilient to errors?</li>
+              <li>Will we withstand extreme conditions?</li>
+              <li>Can we recover from failure?</li>
+              <li>How fast are we able to fix problems?</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Insight</h3>
+            <ul>
+              <li>Do we know what our tests cover?</li>
+              <li>How effective is our monitoring?</li>
+              <li>How effective is our alerting?</li>
+              <li>How mature is our development?</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2>From doubt to decision</h2>
+        <div class="grid three">
+          <article class="card service">
+            <p class="tag">Half a day</p>
+            <h3>Quick Scan</h3>
+            <p>A rapid, interactive session for immediate insight into your current quality.</p>
+            <ul class="ticks">
+              <li>Readiness board for your release</li>
+              <li>Top risks, ranked</li>
+              <li>Go, Caution or No-Go advice</li>
+            </ul>
+            <a href="mailto:info@canigolive.com?subject=Quick%20Scan">Ask about a Quick Scan →</a>
+          </article>
+          <article class="card service featured">
+            <p class="tag">Most complete</p>
+            <h3>Quality Assessment</h3>
+            <p>A workshop with your team that uncovers critical and underexposed areas, based on risk and impact.</p>
+            <ul class="ticks">
+              <li>Current state of your product</li>
+              <li>A test strategy that fits your context</li>
+              <li>Advice on tools and techniques</li>
+              <li>Prioritised improvement roadmap</li>
+            </ul>
+            <a href="mailto:info@canigolive.com?subject=Quality%20Assessment">Plan an assessment →</a>
+          </article>
+          <article class="card service">
+            <p class="tag">Ongoing</p>
+            <h3>Expert Advisory</h3>
+            <p>Objective guidance that keeps your effort on the risks that matter most.</p>
+            <ul class="ticks">
+              <li>Regular risk reviews</li>
+              <li>Coaching for your team</li>
+              <li>A second opinion before big releases</li>
+            </ul>
+            <a href="mailto:info@canigolive.com?subject=Expert%20Advisory">Discuss advisory →</a>
+          </article>
+        </div>
+
+        <h2 class="sub">How it works</h2>
+        <ol class="steps">
+          <li><h3>Intake</h3><p>We learn your product, your release and who it matters to.</p></li>
+          <li><h3>Assess</h3><p>Together we map risk and impact across the sixteen questions.</p></li>
+          <li><h3>Decide</h3><p>You get a clear picture in plain language.</p></li>
+          <li><h3>Improve</h3><p>A prioritised roadmap shows what to do first.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="team" class="alt">
+      <div class="wrap">
+        <h2>Senior Quality Engineers</h2>
+        <div class="grid two">
+          <article class="card person">
+            <img src="assets/denny.jpg" alt="Portrait of Denny van Kleef" width="320" height="320" loading="lazy">
+            <div>
+              <h3>Denny van Kleef</h3>
+              <p>Senior Tech Lead</p>
+              <a href="https://www.linkedin.com/in/dennykleef/" rel="noopener">LinkedIn<span class="sr"> profile of Denny van Kleef</span></a>
+            </div>
+          </article>
+          <article class="card person">
+            <img src="assets/cirilo.jpg" alt="Portrait of Cirilo Wortel" width="320" height="320" loading="lazy">
+            <div>
+              <h3>Cirilo Wortel</h3>
+              <p>Agile Quality &amp; DevOps Strategist</p>
+              <a href="https://www.linkedin.com/in/cirilowortel/" rel="noopener">LinkedIn<span class="sr"> profile of Cirilo Wortel</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="wrap narrow">
+        <h2>Release coming up?</h2>
+        <p class="lead">Tell us what you are shipping and when. We will tell you how we can help.</p>
+        <p class="actions"><a class="btn" href="mailto:info@canigolive.com?subject=Can%20we%20go%20live%3F">Email info@canigolive.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap bar">
+      <p>© 2026 Can We Go Live</p>
+      <p>How much risk are you willing to take?</p>
+    </div>
+  </footer>
+</body>
+</html>

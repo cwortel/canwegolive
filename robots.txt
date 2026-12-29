@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://canigolive.com/sitemap.xml
